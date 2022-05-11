@@ -41,3 +41,9 @@ if(optional.isPresent()) {
   }
 }
 ```
+
+## Example: Reading from a file
+```java
+// Works like the rest, however instead of an URL you pass a File
+JMage.read(new File("yourPath"));
+```
